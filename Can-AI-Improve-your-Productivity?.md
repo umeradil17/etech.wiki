@@ -1,4 +1,5 @@
 ![Productivity](https://image.ibb.co/e00PAL/productivity.png)
+
 [Advances in artificial intelligence](https://www.forbes.com/sites/forbestechcouncil/2018/04/20/seven-artificial-intelligence-advances-expected-this-year/#80b063e26524) are shifting project management from simplistic automation to autonomous predictive actions, data, and insight. 
 
 The shift is big with AI project management having the ability to make intelligent, near-human decisions.   However, there are a few crucial steps to take automated project management to the next-level.
